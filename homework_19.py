@@ -1,0 +1,1 @@
+Follow This link: https://github.com/Mohon127/Image-Compression/tree/main/compression
